@@ -1,19 +1,19 @@
 package application
 
 import (
-	"account-service/config"
-	"account-service/internal/adapters/cache"
-	"account-service/internal/adapters/consumer"
-	database_provider "account-service/internal/adapters/database/provider"
-	"account-service/internal/adapters/kafka"
-	"account-service/internal/adapters/repository"
-	"account-service/internal/domain/services"
-	"account-service/pkg/logger"
+	"base-service/config"
+	"base-service/internal/adapters/cache"
+	"base-service/internal/adapters/consumer"
+	database_provider "base-service/internal/adapters/database/provider"
+	"base-service/internal/adapters/kafka"
+	"base-service/internal/adapters/repository"
+	"base-service/internal/domain/services"
+	"base-service/pkg/logger"
 	"context"
 	"sync"
 	"time"
 
-	ginhttp "account-service/internal/adapters/http"
+	ginhttp "base-service/internal/adapters/http"
 
 	"github.com/joho/godotenv"
 	health "github.com/phankieuphu/go-health-check"

@@ -1,10 +1,10 @@
 package http
 
 import (
-	"account-service/config"
-	"account-service/internal/adapters/http/handler"
-	"account-service/internal/domain/ports"
-	"account-service/pkg/logger"
+	"base-service/config"
+	"base-service/internal/adapters/http/handler"
+	"base-service/internal/domain/ports"
+	"base-service/pkg/logger"
 	"context"
 	"errors"
 	"net/http"

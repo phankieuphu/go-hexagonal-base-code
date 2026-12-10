@@ -1,9 +1,9 @@
 package repository
 
 import (
-	"account-service/internal/adapters/database/models"
-	"account-service/internal/domain/entity"
-	"account-service/internal/domain/ports"
+	"base-service/internal/adapters/database/models"
+	"base-service/internal/domain/entity"
+	"base-service/internal/domain/ports"
 	"context"
 
 	"gorm.io/gorm"

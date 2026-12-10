@@ -1,9 +1,9 @@
 package consumer
 
 import (
-	internal_config "account-service/config"
-	"account-service/internal/domain/ports"
-	"account-service/pkg/logger"
+	internal_config "base-service/config"
+	"base-service/internal/domain/ports"
+	"base-service/pkg/logger"
 	"context"
 	"time"
 

@@ -1,8 +1,8 @@
 package handler
 
 import (
-	"account-service/internal/domain/entity"
-	"account-service/internal/domain/ports"
+	"base-service/internal/domain/entity"
+	"base-service/internal/domain/ports"
 	"net/http"
 
 	"github.com/gin-gonic/gin"

@@ -1,7 +1,7 @@
 package times
 
 import (
-	"account-service/pkg/logger"
+	"base-service/pkg/logger"
 	"fmt"
 	"strconv"
 	"time"

@@ -1,7 +1,7 @@
 package main
 
 import (
-	"account-service/internal/application"
+	"base-service/internal/application"
 	"context"
 	"os"
 	"os/signal"
