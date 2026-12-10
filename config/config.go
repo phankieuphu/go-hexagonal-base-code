@@ -93,7 +93,7 @@ func LoadConfig() *Config {
 			Brokers:       getEnvStringSlice("KAFKA_BROKERS", []string{"localhost:9092"}),
 			ProducerTopic: GetEnv("KAFKA_PRODUCER_TOPIC", "account.events"),
 			ConsumerTopic: GetEnv("KAFKA_CONSUMER_TOPIC", "identity.user-events"),
-			ConsumerGroup: GetEnv("KAFKA_CONSUMER_GROUP", "account-service"),
+			ConsumerGroup: GetEnv("KAFKA_CONSUMER_GROUP", "base-service"),
 		},
 		Redis: Redis{
 			Host:     GetEnv("REDIS_HOST", "localhost"),

@@ -1,7 +1,7 @@
 package ports
 
 import (
-	"account-service/internal/domain/entity"
+	"base-service/internal/domain/entity"
 	"context"
 )
 

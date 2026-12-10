@@ -1,9 +1,9 @@
 package services
 
 import (
-	"account-service/config"
-	"account-service/internal/domain/entity"
-	"account-service/internal/domain/ports"
+	"base-service/config"
+	"base-service/internal/domain/entity"
+	"base-service/internal/domain/ports"
 	"context"
 )
 

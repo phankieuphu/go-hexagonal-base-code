@@ -1,6 +1,6 @@
 package config
 
-import "account-service/pkg/logger"
+import "base-service/pkg/logger"
 
 type Logger struct {
 	Level     string // debug, info, warn, error

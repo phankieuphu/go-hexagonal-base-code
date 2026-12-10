@@ -1,7 +1,7 @@
 package database_provider
 
 import (
-	"account-service/config"
+	"base-service/config"
 	"fmt"
 
 	"gorm.io/driver/mysql"

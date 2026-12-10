@@ -1,8 +1,8 @@
 package consumer
 
 import (
-	internal_config "account-service/config"
-	"account-service/pkg/logger"
+	internal_config "base-service/config"
+	"base-service/pkg/logger"
 	"context"
 
 	"github.com/aws/aws-sdk-go-v2/config"

@@ -1,4 +1,4 @@
-module account-service
+module base-service
 
 go 1.26.4
 

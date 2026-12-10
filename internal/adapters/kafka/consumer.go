@@ -1,8 +1,8 @@
 package kafka
 
 import (
-	"account-service/config"
-	"account-service/pkg/logger"
+	"base-service/config"
+	"base-service/pkg/logger"
 	"context"
 
 	"github.com/IBM/sarama"
